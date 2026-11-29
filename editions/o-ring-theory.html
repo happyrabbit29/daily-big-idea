@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Daily Big Idea, Edition 031: The O-Ring Theory and why complex production depends on the quality of every critical task and handoff.">
+<meta name="theme-color" content="#f1eadb">
+<title>Edition 031 - The O-Ring Theory | Daily Big Idea</title>
+<style>
+:root{--paper:#f1eadb;--sheet:#faf7ef;--ink:#202c3a;--muted:#626b70;--red:#c44d35;--blue:#315e83;--gold:#d49a37;--rule:rgba(32,44,58,.2);--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",sans-serif;--mono:Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 var(--sans)}a{color:#a23a28;text-underline-offset:3px}.wrap{width:min(900px,calc(100% - 42px));margin:auto}
+.topbar{display:flex;justify-content:space-between;gap:15px;padding:21px 0;border-bottom:1px solid var(--rule);font:700 10px var(--mono);letter-spacing:.13em;text-transform:uppercase}.topbar a{color:var(--ink);text-decoration:none}.issue{color:var(--muted)}
+header{padding:clamp(54px,9vw,98px) 0 44px}.header-grid{display:grid;grid-template-columns:1fr 130px;gap:25px;align-items:end}.kicker,.label{font:700 10px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--red)}.kicker:before{content:"";display:inline-block;width:28px;height:2px;background:var(--red);vertical-align:middle;margin-right:10px}
+h1{margin:21px 0 18px;font:400 clamp(3.1rem,8.5vw,6.3rem)/.91 var(--serif);letter-spacing:-.065em}.dek{max-width:650px;margin:0;color:#465565;font:400 clamp(1.2rem,2.6vw,1.55rem)/1.48 var(--serif)}.header-stamp{width:118px;height:118px;border:1px solid var(--red);border-radius:50%;display:grid;place-items:center;transform:rotate(9deg);color:var(--red);font:700 10px/1.5 var(--mono);letter-spacing:.12em;text-align:center}
+.meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;color:var(--muted);font:700 10px var(--mono);letter-spacing:.1em;text-transform:uppercase}.thesis{margin:10px 0 58px;padding:22px 24px;background:var(--ink);color:var(--sheet);border-left:6px solid var(--red);display:grid;grid-template-columns:1fr auto;gap:18px;align-items:end}.thesis strong{display:block;color:#f0bd70;font:700 10px var(--mono);letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}.thesis p{margin:0;font:400 1.2rem/1.4 var(--serif)}.thesis .stamp{color:#bfc9ce;font:700 9px var(--mono);letter-spacing:.12em;text-align:right}
+main{padding-bottom:68px}.label{margin:47px 0 10px;color:var(--blue)}h2{margin:0 0 17px;font:400 clamp(2rem,5vw,3rem)/1.06 var(--serif);letter-spacing:-.045em}h3{margin:24px 0 7px;font-size:1.04rem}p{margin:0 0 17px}.lead:first-letter{float:left;padding:8px 9px 0 0;color:var(--red);font:400 4.2rem/.76 var(--serif)}.pull{margin:34px 0;padding:9px 0 9px 24px;border-left:2px solid var(--gold);color:#31516a;font:italic 1.55rem/1.4 var(--serif)}
+.diagram{margin:34px 0 40px;padding:22px;background:var(--sheet);border:1px solid var(--rule)}.diagram-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px;color:var(--muted);font:700 9px var(--mono);letter-spacing:.12em;text-transform:uppercase}.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}.stage{padding:15px 13px;background:#f4efe3;border:1px solid var(--rule)}.stage b{display:block;color:var(--red);font:700 10px var(--mono);margin-bottom:8px}.stage strong{display:block;font:400 1.08rem/1.2 var(--serif);margin-bottom:8px}.stage span{display:block;color:#4f5b64;font-size:.78rem;line-height:1.5}.diagram-note{margin:15px 0 0;color:var(--muted);font-size:.78rem}
+.example{margin:26px 0;padding:23px 25px;background:#e5e9e7;border-top:3px solid var(--blue)}.tag{color:var(--blue);font:700 10px var(--mono);letter-spacing:.13em;text-transform:uppercase}.formula{margin:14px 0;padding:13px 15px;background:#fbfaf5;border:1px solid #c7d0cc;font:700 clamp(.92rem,2.5vw,1.1rem) var(--mono);overflow-wrap:anywhere}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:23px}.mini{padding-top:12px;border-top:1px solid var(--rule)}.mini h3{margin-top:0;color:var(--blue)}.questions{counter-reset:q;list-style:none;padding:0;margin:20px 0 38px}.questions li{counter-increment:q;display:grid;grid-template-columns:40px 1fr;gap:14px;padding:15px 0;border-top:1px solid var(--rule)}.questions li:before{content:"0" counter(q);color:var(--red);font:700 12px var(--mono);padding-top:4px}
+.sources{margin-top:45px;padding:25px;background:var(--ink);color:var(--sheet)}.sources h2{font-size:2rem}.sources p{color:#cbd1d1;font-size:.9rem}.sources ol{padding-left:20px;margin:0}.sources li{padding:7px 0;font-size:.87rem}.sources a{color:#f0bd70}
+footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:22px 0 34px;border-top:1px solid var(--rule);color:var(--muted);font:700 9px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+@media(max-width:850px){.timeline{grid-template-columns:1fr 1fr}}@media(max-width:650px){body{font-size:15px}.wrap{width:calc(100% - 30px)}.header-grid{grid-template-columns:1fr}.header-stamp{width:88px;height:88px}.thesis{grid-template-columns:1fr}.thesis .stamp{text-align:left}.two-col{grid-template-columns:1fr}.timeline{grid-template-columns:1fr}.sources{padding:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body><div class="wrap">
+<nav class="topbar"><a href="../index.html">← Daily Big Idea / Archive</a><span class="issue">No. 031 / 29 Nov 2026</span></nav>
+<header><div class="header-grid"><div><div class="kicker">Economics · Operations · Strategy · Investing</div><h1>A great team<br>can fail at the join.</h1><p class="dek">In a complex product, excellence is not the average quality of the parts. It is whether every critical task works with every other one. The weakest handoff can put the whole result at risk.</p></div><div class="header-stamp">FIELD<br>NOTES<br>NO. 031</div></div><div class="meta"><span>Edition 031</span><span>29 November 2026</span><span>Reading time · 7 minutes</span></div></header>
+<aside class="thesis"><div><strong>The idea in one sentence</strong><p>When production tasks are strong complements, the value created by one stage depends on the quality of the others. A small error in a critical step can erase a surprising amount of work done everywhere else.</p></div><div class="stamp">EVERY TASK<br>MATTERS.<br>EVERY JOIN<br>MATTERS.</div></aside>
+<main>
+<div class="label">01 / The opening scene</div><h2>One seal. A system full of warnings.</h2>
+<p class="lead">On 28 January 1986, the Space Shuttle Challenger broke apart shortly after launch. The Rogers Commission traced the loss to the failure of a pressure seal in the aft field joint of the right solid rocket motor. The rubber O-rings were a small component in a very large machine. But the joint's design was sensitive to temperature, dimensions, material behaviour, processing and the loads created during launch.</p>
+<p>The Commission did not describe a story in which one defective ring simply ruined an otherwise perfect system. It described an engineering design with known sensitivities, test evidence that had not been acted on adequately, and a decision process that allowed the risk to persist. The distinction matters: a tiny component can be critical, but its performance is shaped by the system around it.</p>
+<p>Seven years later, economist Michael Kremer borrowed the O-ring as a metaphor for a different problem. In his 1993 paper, <em>The O-Ring Theory of Economic Development</em>, he asked what happens when a production process consists of many tasks and a serious mistake in any one of them can destroy much of the value created by the others.</p>
+<div class="pull">A complex product is only as dependable as the chain of tasks that turns its parts into a working whole.</div>
+
+<div class="label">02 / The mechanism</div><h2>Some tasks are complements, not ingredients.</h2>
+<p>Imagine building a jet engine. Design, casting, machining, assembly, controls software and testing each add value. But they do not add value independently. A precisely machined turbine disc is not enough if the metallurgy is wrong. Perfect software cannot rescue a component that fails under heat. A finished engine that fails certification cannot be delivered to an airline.</p>
+<p>This is <strong>task complementarity</strong>. In many production systems, the stages reinforce one another. A task completed to a high standard makes the other tasks more valuable; a failure in one indispensable stage can reduce the value of the entire output.</p>
+<div class="diagram"><div class="diagram-head"><span>A simplified chain of complementary tasks</span><span>One product · many chances to fail</span></div><div class="timeline">
+<div class="stage"><b>01 / SPECIFY</b><strong>Design the right thing</strong><span>Requirements, tolerances and interfaces must be understood before work begins.</span></div>
+<div class="stage"><b>02 / MAKE</b><strong>Build each component</strong><span>Materials, skills, tooling and process control determine whether parts meet spec.</span></div>
+<div class="stage"><b>03 / INTEGRATE</b><strong>Make parts work together</strong><span>Dimensions, software, suppliers and teams must agree at every handoff.</span></div>
+<div class="stage"><b>04 / VERIFY</b><strong>Prove the whole system</strong><span>Testing and certification must establish that the finished product is safe and usable.</span></div>
+</div><p class="diagram-note">This is a conceptual chain, not a claim that every industry has exactly four stages. Real systems contain parallel work, feedback loops, redundancy and rework.</p></div>
+<p>Kremer's model also helps explain why highly skilled workers and firms may cluster together. If one person's output depends on the quality of colleagues' work, a highly capable worker is more productive alongside other highly capable workers. Firms therefore have an incentive to match high-skill people with high-skill people, and to pay for the team rather than treating every role as interchangeable.</p>
+<p>The implication can extend beyond a single factory. Places with reliable suppliers, technical talent, testing facilities, logistics and institutions can support production that is difficult to assemble elsewhere. The ecosystem becomes complementary too.</p>
+
+<div class="label">03 / A numerical illustration</div><h2>Small failure rates multiply.</h2>
+<p>Take a deliberately simple example. A product needs ten separate checks to pass. Each check has a 99% chance of being completed correctly. Assume the checks are independent and every one is essential. The chance that the entire chain succeeds is not 99%. It is the probability that all ten succeed.</p>
+<div class="example"><div class="tag">The arithmetic of a critical chain</div>
+<div class="formula">10 stages × 99% reliability each = 0.99¹⁰ = 90.4%</div>
+<p>Now imagine process improvements raise the reliability of every stage from 99% to 99.9%.</p>
+<div class="formula">10 stages × 99.9% reliability each = 0.999¹⁰ = 99.0%</div>
+<p>A nine-tenths-of-a-percentage-point improvement at each stage lifts the modelled end-to-end success rate from about 90% to about 99%. That is a large change in the reliability of the finished product, even though no single step looked dramatically broken.</p></div>
+<p>This is an illustration, not a forecast. The calculation assumes independence and that any failed check makes the output unusable. Real processes may allow rework, substitute components, redundant systems or partial recovery. But the arithmetic captures the intuition: when many tasks must all go right, small error probabilities accumulate.</p>
+
+<div class="label">04 / A real-world case</div><h2>The A380: the plane was not one factory.</h2>
+<p>The Airbus A380 programme shows why integration can become a production challenge in its own right. The aircraft brought together design, manufacturing and installation work spread across a complex industrial system. Electrical wiring was not a decorative detail added at the end; it had to fit the aircraft's evolving structure, systems and customer configurations.</p>
+<p>In its May 2008 programme review, Airbus said the transition from low-rate, individually built aircraft to full serial production was taking more time and resources than expected. Seventeen aircraft were at different stages of production, mainly in wiring installation and systems testing. Airbus revised its delivery plan from 13 to 12 aircraft for 2008 and from 25 to 21 for 2009.</p>
+<p>The lesson is not that one cable caused every delay. It is that the value of each completed section depended on successful integration with the others. Work can be excellent inside each specialist team and still fail at the boundaries between them. When interfaces do not line up, rework travels backwards through the chain.</p>
+<div class="pull">A component can be finished. A project is finished only when the components work together.</div>
+
+<div class="label">05 / Why investors should care</div><h2>Capacity is not the same as a working asset.</h2>
+<p>Consider a power project. The turbine may be delivered, the solar modules installed, the battery containers placed and the construction contractor paid. Yet commercial operation can still depend on approvals, protection systems, grid connection, testing, control software, fuel or storage arrangements and a successful handover to the operator.</p>
+<p>If a critical interface is unresolved, the asset may be physically impressive but financially unproductive. Revenue starts later, interest during construction may continue to accrue, contractors may face penalties, and the owner may need more working capital. A delay of one month is not just one month of lost time; it can move an entire stream of cash flows and change project returns.</p>
+<div class="two-col">
+<div class="mini"><h3>What the model highlights</h3><p>Quality at each indispensable stage, compatibility between suppliers, commissioning performance, first-pass yield, rework, defect rates, warranty claims and the ability to close out open issues.</p></div>
+<div class="mini"><h3>What a headline misses</h3><p>Installed capacity, percentage of capex spent, equipment delivered or management's broad statement that a project is “substantially complete”. None proves that the whole chain can earn revenue reliably.</p></div>
+</div>
+<p>For equity research, this changes the questions asked about a growth story. A company can announce a large order book or a rapid capacity expansion, but investors should also ask whether its suppliers, engineering teams, quality systems and customers can execute as one system. In a high-complementarity business, scaling the weakest interfaces may matter more than adding another headline asset.</p>
+
+<div class="label">06 / The boundaries</div><h2>Not every business is an O-ring business.</h2>
+<ul>
+<li><strong>Substitution changes the maths.</strong> If a failed supplier can be replaced, a process can be reworked or another machine can take over, one error does not necessarily destroy the whole output.</li>
+<li><strong>Failures are often correlated.</strong> A common software standard, power outage, weather event or bad design rule can affect several stages at once. The simple multiplication example assumes independent checks and can understate shared risks.</li>
+<li><strong>Quality is not always observable.</strong> Kremer's model examines how imperfect information about skill affects matching. In real organisations, credentials and past performance are imperfect signals of future reliability.</li>
+<li><strong>Institutions and incentives still matter.</strong> Technology, capital, regulation, management and the freedom to report problems all shape whether teams can do good work. A model of task complementarity is not a complete theory of development or corporate performance.</li>
+<li><strong>This is not the Theory of Constraints.</strong> A bottleneck framework asks which capacity constraint currently limits throughput. The O-Ring idea asks how the quality of complementary tasks affects the value of the finished output. The two can be useful together, but they are not the same thing.</li>
+</ul>
+
+<div class="label">07 / Put it to work</div><h2>Five questions to ask before you underwrite execution.</h2>
+<ol class="questions">
+<li>Which tasks are truly indispensable, and which can be substituted, buffered, repaired or completed in parallel?</li>
+<li>Where are the handoffs between the company, its suppliers, contractors, regulators, customers and grid or logistics partners?</li>
+<li>What evidence shows that end-to-end quality is improving: first-pass yield, rework hours, commissioning time, defects, outages or warranty costs?</li>
+<li>Who owns integration and configuration control when different teams or vendors change their part of the system?</li>
+<li>What happens to revenue, margins, capex and returns if one critical stage is late, fails testing or requires redesign?</li>
+</ol>
+<p><strong>The practical takeaway:</strong> Map a complex business as a chain of critical tasks, not just a collection of assets. Look beyond average performance and inspect the joins: where information, components, responsibilities and incentives pass from one team to another. When tasks are strong complements, the most valuable improvement may be fixing the handoff nobody owns.</p>
+
+<section class="sources"><h2>Further reading</h2><p>The original economic model, the official investigation of Challenger and Airbus's own programme updates.</p><ol>
+<li>Michael Kremer (1993), “The O-Ring Theory of Economic Development,” <em>The Quarterly Journal of Economics</em>, 108(3), 551–575. <a href="https://doi.org/10.2307/2118400" target="_blank" rel="noopener">Original paper</a> · <a href="https://econpapers.repec.org/article/oupqjecon/v_3a108_3ay_3a1993_3ai_3a3_3ap_3a551-575..htm" target="_blank" rel="noopener">Abstract and publication details</a>.</li>
+<li>Presidential Commission on the Space Shuttle Challenger Accident (1986), Report, Volume I, Chapter IV: “The Cause of the Accident.” <a href="https://www.nasa.gov/history/rogersrep/v1ch4.htm" target="_blank" rel="noopener">Read the NASA report</a>.</li>
+<li>Presidential Commission on the Space Shuttle Challenger Accident (1986), Report, Volume I, Chapter VI: “An Accident Rooted in History.” <a href="https://www.nasa.gov/history/rogersrep/v1ch6.htm" target="_blank" rel="noopener">Read the NASA findings</a>.</li>
+<li>Airbus (13 May 2008), “EADS – A380 review: A380 production ramp-up revisited.” <a href="https://www.airbus.com/en/newsroom/press-releases/2008-05-ad-hoc-release-13-may-2008-eads-a380-review-a380-production-ramp-up" target="_blank" rel="noopener">Read the programme update</a>.</li>
+<li>Isabel Dörfler and Oliver Baumann (2014), “Learning from a Drastic Failure: The Case of the Airbus A380 Program,” <em>Industry and Innovation</em>, 21(3), 197–214. <a href="https://doi.org/10.1080/13662716.2014.910891" target="_blank" rel="noopener">Read the research paper</a>.</li>
+</ol></section>
+</main>
+<footer><span>Daily Big Idea · Edition 031</span><span>Read carefully. Think differently.</span></footer>
+</div></body></html>
