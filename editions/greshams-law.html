@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Daily Big Idea, Edition 032: Gresham's Law and why money people value more can disappear from everyday circulation.">
+<meta name="theme-color" content="#f1eadb">
+<title>Edition 032 - Gresham's Law: Why Good Money Disappears | Daily Big Idea</title>
+<style>
+:root{--paper:#f1eadb;--sheet:#faf7ef;--ink:#202c3a;--muted:#626b70;--red:#c44d35;--blue:#315e83;--gold:#d49a37;--rule:rgba(32,44,58,.2);--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",sans-serif;--mono:Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 var(--sans)}a{color:#a23a28;text-underline-offset:3px}.wrap{width:min(900px,calc(100% - 42px));margin:auto}
+.topbar{display:flex;justify-content:space-between;gap:15px;padding:21px 0;border-bottom:1px solid var(--rule);font:700 10px var(--mono);letter-spacing:.13em;text-transform:uppercase}.topbar a{color:var(--ink);text-decoration:none}.issue{color:var(--muted)}
+header{padding:clamp(54px,9vw,98px) 0 44px}.header-grid{display:grid;grid-template-columns:1fr 130px;gap:25px;align-items:end}.kicker,.label{font:700 10px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--red)}.kicker:before{content:"";display:inline-block;width:28px;height:2px;background:var(--red);vertical-align:middle;margin-right:10px}
+h1{margin:21px 0 18px;font:400 clamp(3.1rem,8.5vw,6.3rem)/.91 var(--serif);letter-spacing:-.065em}.dek{max-width:650px;margin:0;color:#465565;font:400 clamp(1.2rem,2.6vw,1.55rem)/1.48 var(--serif)}.header-stamp{width:118px;height:118px;border:1px solid var(--red);border-radius:50%;display:grid;place-items:center;transform:rotate(9deg);color:var(--red);font:700 10px/1.5 var(--mono);letter-spacing:.12em;text-align:center}
+.meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;color:var(--muted);font:700 10px var(--mono);letter-spacing:.1em;text-transform:uppercase}.thesis{margin:10px 0 58px;padding:22px 24px;background:var(--ink);color:var(--sheet);border-left:6px solid var(--red);display:grid;grid-template-columns:1fr auto;gap:18px;align-items:end}.thesis strong{display:block;color:#f0bd70;font:700 10px var(--mono);letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}.thesis p{margin:0;font:400 1.2rem/1.4 var(--serif)}.thesis .stamp{color:#bfc9ce;font:700 9px var(--mono);letter-spacing:.12em;text-align:right}
+main{padding-bottom:68px}.label{margin:47px 0 10px;color:var(--blue)}h2{margin:0 0 17px;font:400 clamp(2rem,5vw,3rem)/1.06 var(--serif);letter-spacing:-.045em}h3{margin:24px 0 7px;font-size:1.04rem}p{margin:0 0 17px}.lead:first-letter{float:left;padding:8px 9px 0 0;color:var(--red);font:400 4.2rem/.76 var(--serif)}.pull{margin:34px 0;padding:9px 0 9px 24px;border-left:2px solid var(--gold);color:#31516a;font:italic 1.55rem/1.4 var(--serif)}
+.diagram{margin:34px 0 40px;padding:22px;background:var(--sheet);border:1px solid var(--rule)}.diagram-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px;color:var(--muted);font:700 9px var(--mono);letter-spacing:.12em;text-transform:uppercase}.coin-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.coin-panel{padding:18px;background:#f4efe3;border:1px solid var(--rule);display:grid;grid-template-columns:92px 1fr;gap:15px;align-items:center}.coin{width:82px;height:82px;border-radius:50%;display:grid;place-items:center;text-align:center;font:700 9px/1.3 var(--mono);letter-spacing:.08em;border:5px double #9f8d68;background:radial-gradient(circle at 35% 30%,#f4e9c9,#c6ad7a 70%,#a88c58);color:#4d412d;box-shadow:inset 0 0 0 2px rgba(255,255,255,.45)}.coin.clad{border-color:#8b989d;background:radial-gradient(circle at 35% 30%,#e7e8e5,#9ea9aa 72%,#77858b);color:#34414a}.coin-copy b{display:block;color:var(--red);font:700 10px var(--mono);letter-spacing:.11em;text-transform:uppercase;margin-bottom:5px}.coin-copy strong{display:block;font:400 1.13rem/1.2 var(--serif);margin-bottom:5px}.coin-copy span{display:block;color:#4f5b64;font-size:.8rem;line-height:1.5}.choice{margin-top:15px;padding:14px 16px;background:var(--ink);color:var(--sheet);display:grid;grid-template-columns:1fr 1fr;gap:12px}.choice b{display:block;color:#f0bd70;font:700 9px var(--mono);letter-spacing:.12em;text-transform:uppercase;margin-bottom:4px}.choice span{font:400 1rem/1.3 var(--serif)}.diagram-note{margin:15px 0 0;color:var(--muted);font-size:.78rem}
+.example{margin:26px 0;padding:23px 25px;background:#e5e9e7;border-top:3px solid var(--blue)}.tag{color:var(--blue);font:700 10px var(--mono);letter-spacing:.13em;text-transform:uppercase}.formula{margin:14px 0;padding:13px 15px;background:#fbfaf5;border:1px solid #c7d0cc;font:700 clamp(.92rem,2.5vw,1.1rem) var(--mono);overflow-wrap:anywhere}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:23px}.mini{padding-top:12px;border-top:1px solid var(--rule)}.mini h3{margin-top:0;color:var(--blue)}.questions{counter-reset:q;list-style:none;padding:0;margin:20px 0 38px}.questions li{counter-increment:q;display:grid;grid-template-columns:40px 1fr;gap:14px;padding:15px 0;border-top:1px solid var(--rule)}.questions li:before{content:"0" counter(q);color:var(--red);font:700 12px var(--mono);padding-top:4px}
+.sources{margin-top:45px;padding:25px;background:var(--ink);color:var(--sheet)}.sources h2{font-size:2rem}.sources p{color:#cbd1d1;font-size:.9rem}.sources ol{padding-left:20px;margin:0}.sources li{padding:7px 0;font-size:.87rem}.sources a{color:#f0bd70}
+footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:22px 0 34px;border-top:1px solid var(--rule);color:var(--muted);font:700 9px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+@media(max-width:850px){.coin-panel{grid-template-columns:1fr;text-align:center}.coin{margin:auto}}@media(max-width:650px){body{font-size:15px}.wrap{width:calc(100% - 30px)}.header-grid{grid-template-columns:1fr}.header-stamp{width:88px;height:88px}.thesis{grid-template-columns:1fr}.thesis .stamp{text-align:left}.two-col,.coin-grid,.choice{grid-template-columns:1fr}.coin-panel{grid-template-columns:82px 1fr;text-align:left}.coin{margin:0}.sources{padding:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body><div class="wrap">
+<nav class="topbar"><a href="../index.html">← Daily Big Idea / Archive</a><span class="issue">No. 032 / 30 Nov 2026</span></nav>
+<header><div class="header-grid"><div><div class="kicker">Money · History · Economics · Markets</div><h1>The better coin<br>stays in the drawer.</h1><p class="dek">Gresham's Law explains why money people value more can disappear from everyday circulation. When two forms of money must trade at the same official value despite having different underlying worth, people tend to spend the one they value less and keep the better one.</p></div><div class="header-stamp">FIELD<br>NOTES<br>NO. 032</div></div><div class="meta"><span>Edition 032</span><span>30 November 2026</span><span>Reading time · 7 minutes</span></div></header>
+<aside class="thesis"><div><strong>The idea in one sentence</strong><p>When two monies are forced to circulate at the same face value, the one with greater underlying value is more likely to be saved, hoarded, melted or exported, leaving the lower-value money to do the everyday spending.</p></div><div class="stamp">SAME PRICE.<br>DIFFERENT<br>INCENTIVES.</div></aside>
+<main>
+<div class="label">01 / The opening scene</div><h2>Two quarters. One checkout.</h2>
+<p class="lead">Imagine reaching into a pocket and finding two 25-cent coins. One is an older silver coin. The other is a newer copper-nickel coin. The cashier accepts either at the same face value. The vending machine does too. But a coin collector or metal dealer would not value them equally.</p>
+<p>If the silver inside the first coin is worth more than 25 cents, spending it is a small act of generosity to the next person in the chain. You can use either coin to buy the same thing, so why hand over the one that can command more elsewhere? Keep the silver coin. Spend the one whose metal is worth less than its printed value.</p>
+<p>Repeat that choice across thousands of people and businesses. The silver coins begin to vanish from cash registers. The cheaper coins keep moving. The result looks strange: the money people value more is the money they stop using.</p>
+<div class="pull">The “bad” coin does not win because people prefer it. It wins because the rules make both coins spend for the same amount.</div>
+<p>The economist's name for this pattern is <strong>Gresham's Law</strong>, usually summarised as “bad money drives out good money”. The labels are about relative monetary or metallic value, not about whether a currency is morally good or badly designed.</p>
+
+<div class="label">02 / Where the name came from</div><h2>A Tudor complaint, named centuries later.</h2>
+<p>Thomas Gresham was an English merchant who worked as a financial representative of the Crown in Antwerp. In a letter to Queen Elizabeth I, he connected the disappearance of high-quality gold coins from England with Henry VIII's debasement of the currency: the amount of fine gold in the coins had been cut.</p>
+<p>But Gresham did not coin the name of the law. The Cleveland Federal Reserve traces the phrase “Gresham's law” to economist Henry D. Macleod's 1858 book, <em>Elements of Political Economy</em>. The familiar wording “bad money drives out good” was popularised by William Stanley Jevons in his 1875 book, <em>Money and the Mechanism of Exchange</em>.</p>
+<p>That history is a useful warning in itself. A memorable label can make an idea sound simpler and older than the evidence behind it. The mechanism is real, but the conditions matter.</p>
+
+<div class="label">03 / The mechanism</div><h2>One official price, two private values.</h2>
+<p>Gresham's Law needs more than two coins with different metal content. The key condition is that people are required, or strongly induced, to treat them as equivalent in transactions. A legal rule, official exchange ratio or fixed denomination can prevent the price from adjusting to reflect the difference.</p>
+<div class="diagram"><div class="diagram-head"><span>The same face value can hide a different underlying value</span><span>Illustrative coin example</span></div>
+<div class="coin-grid">
+<div class="coin-panel"><div class="coin">SILVER<br>COIN</div><div class="coin-copy"><b>Good money</b><strong>25¢ face value</strong><span>Suppose its metal could be sold for 32¢. Spending it gives away 7¢ of value.</span></div></div>
+<div class="coin-panel"><div class="coin clad">CLAD<br>COIN</div><div class="coin-copy"><b>Bad money</b><strong>25¢ face value</strong><span>Suppose its metal is worth 4¢. It still settles a 25¢ bill, so it is the cheaper coin to spend.</span></div></div>
+</div><div class="choice"><div><b>At the checkout</b><span>Spend the coin with the lower metal value.</span></div><div><b>Outside the checkout</b><span>Keep, trade or melt the coin with the higher metal value.</span></div></div>
+<p class="diagram-note">The metal values are hypothetical and chosen only to show the incentive. The two coins are assumed to be accepted at the same official face value.</p></div>
+<p>There are three steps:</p>
+<ol>
+<li><strong>Different underlying values:</strong> the coins contain different amounts of a valuable metal, or are otherwise worth different amounts outside ordinary transactions.</li>
+<li><strong>A fixed transaction value:</strong> rules or market frictions make both coins spend as if they were equal. A shop cannot simply charge a premium for the silver coin.</li>
+<li><strong>Selective use:</strong> people spend the coin that costs them less to part with and retain the coin that is worth more elsewhere.</li>
+</ol>
+<p>The good coin can leave circulation in several ways. It may be saved, collected, melted for its metal or sent abroad to a market where its value can be recognised. The less valuable coin remains available for daily payments.</p>
+
+<div class="label">04 / The real-world case</div><h2>America's silver coins begin to disappear.</h2>
+<p>By the mid-1960s, the United States faced a growing shortage of silver. In a special message to Congress on <strong>3 June 1965</strong>, President Lyndon B. Johnson proposed a change to the country's coinage. The new dime and quarter would use copper-nickel outer layers bonded to a copper core. The half dollar would retain silver, but its silver content would fall from 90% to 40%.</p>
+<p>The <strong>Coinage Act of 1965</strong> was signed on 23 July. The US Mint began production of the new quarters in August, and they entered circulation on 1 November 1965. The Mint designed the new coins to work alongside the older silver coins in vending machines and other coin-operated devices. They had the same denomination, but a different composition.</p>
+<p>The Federal Reserve Bank of Cleveland describes the familiar result: pre-1965 silver quarters were quickly withdrawn from circulation, leaving the newer, lower-metal-content quarters in use. The pattern was not just a story about collectors liking shiny objects. It was a predictable response to two coins being accepted at the same face value while carrying different value outside the payment system.</p>
+<div class="example"><div class="tag">A useful detail from the transition</div>
+<p>In 1968, the US Mint explained that the Treasury and Federal Reserve Banks were issuing clad dimes and quarters while holding silver coins that flowed back to the Fed. The coins were separated: the clad pieces returned to circulation, while the silver pieces were held at the Mints for melting. The central bank's recycling system had to adapt to the public's sorting behaviour.</p>
+<p>That is the law made visible. The payment system continued to work, but the composition of the money moving through it changed.</p></div>
+
+<div class="label">05 / What investors should notice</div><h2>When the price cannot move, the shortage moves somewhere else.</h2>
+<p>Gresham's Law is a monetary principle, not a universal rule that every inferior product defeats every superior one. Its wider lesson for investors is about distorted prices. When regulation or a fixed conversion rule prevents a price from reflecting scarcity, the imbalance may show up in quantities and behaviour instead.</p>
+<p>Think about a currency peg. If a government promises to exchange domestic currency for foreign currency at an official rate that is too generous, people may try to convert their domestic money into the scarce foreign reserve. The official price can remain unchanged for a while, but the pressure shows up as falling reserves, rationing, queues, capital controls or a parallel-market premium.</p>
+<p>This is an analogy, not always a textbook case of Gresham's Law. Currency substitution and capital flight have their own mechanisms. The common question is whether an official price is preventing people from expressing what they believe an asset or currency is worth.</p>
+<div class="two-col">
+<div class="mini"><h3>Watch the official signal</h3><p>Published exchange rates, regulated prices, legal-tender rules, administered tariffs and announced conversion promises can describe the price the system wants to show.</p></div>
+<div class="mini"><h3>Watch the behavioural signal</h3><p>Stockpiles, reserve losses, withdrawal rates, shortages, informal premiums, export flows and the quality of goods offered for sale can reveal the price the system is struggling to suppress.</p></div>
+</div>
+<p>For company analysis, the same reasoning can help identify the consequences of price controls and regulated returns, though it should not be labelled Gresham's Law automatically. If a producer must sell below replacement cost, supply can disappear, quality can fall or customers can be rationed. A published tariff may look stable while the underlying economics deteriorate.</p>
+
+<div class="label">06 / The important caveat</div><h2>“Bad money drives out good” is not a universal law.</h2>
+<p>The textbook version assumes a fixed official relationship between two monies. If people can freely quote a premium for the silver coin, it can continue to circulate at a higher price rather than disappear. The price can adjust, reducing the incentive to spend the coin at face value.</p>
+<p>Economists Arthur Rolnick and Warren Weber challenged the simplest versions of Gresham's Law in a 1986 <em>Journal of Political Economy</em> paper. They argued that fixed transaction costs involved in using currencies at non-par prices can help explain when the pattern occurs. In plain language, people may know two monies are not equally valuable but still find it inconvenient or costly to negotiate a different price for each one.</p>
+<p>Other limits matter too:</p>
+<ul>
+<li><strong>Metal value is not the only definition of “good”.</strong> A currency may have a stronger payment network, better convertibility or lower inflation. Those qualities can affect use in ways that a coin's metal content does not capture.</li>
+<li><strong>Hoarding is not always caused by legal tender rules.</strong> Collectability, expected appreciation, fear of shortages and sentiment can also remove coins from circulation.</li>
+<li><strong>People can use different monies for different jobs.</strong> One currency may be used for wages and taxes while another is used to save or settle international trade. That is currency substitution, and its causes can be broader than Gresham's Law.</li>
+</ul>
+
+<div class="label">07 / Put it to work</div><h2>Five questions for spotting a hidden price.</h2>
+<ol class="questions">
+<li>Are two assets, currencies or goods being treated as equivalent by a rule even though their economic values differ?</li>
+<li>Can the official price adjust, or is it fixed by law, policy, contract or transaction costs?</li>
+<li>What do people choose to spend, save, export, hoard or avoid when given the choice?</li>
+<li>If the visible price is not moving, where is the imbalance appearing: reserves, queues, shortages, quality, delivery times or parallel markets?</li>
+<li>What happens if the rule changes and the suppressed price difference is allowed to surface?</li>
+</ol>
+<p><strong>The practical takeaway:</strong> Do not stop at the official price. When two things are forced to trade at the same value, compare what they are worth outside that transaction. People's choices about what they spend and what they keep can reveal a scarcity long before the headline price does.</p>
+
+<section class="sources"><h2>Further reading</h2><p>Primary documents, monetary history and the academic debate about when the law actually applies.</p><ol>
+<li>Richard Dutu, Ed Nosal and Guillaume Rocheteau (1 October 2005), Federal Reserve Bank of Cleveland, “The Tale of Gresham's Law.” <a href="https://www.clevelandfed.org/-/media/project/clevelandfedtenant/clevelandfedsite/publications/economic-commentary/2005/ec-20051001-the-tale-of-greshams-law-pdf.pdf" target="_blank" rel="noopener">Read the Economic Commentary</a>.</li>
+<li>Lyndon B. Johnson (3 June 1965), “Special Message to the Congress Proposing Changes in the Coinage System.” <a href="https://www.presidency.ucsb.edu/documents/special-message-the-congress-proposing-changes-the-coinage-system" target="_blank" rel="noopener">Read the primary document</a>.</li>
+<li>United States Mint, “Historic Coin Production.” <a href="https://www.usmint.gov/learn/history/historic-coin-production" target="_blank" rel="noopener">Read the official coinage history</a>.</li>
+<li>United States Mint (4 June 1968), “Answer to Inquiries Regarding Issuing of Clad Coins.” <a href="https://www.usmint.gov/learn/history/historical-documents/inquiries-regarding-issuing-of-clad-coins" target="_blank" rel="noopener">Read the contemporary explanation of coin separation</a>.</li>
+<li>Arthur J. Rolnick and Warren E. Weber (1986), “Gresham's Law or Gresham's Fallacy?”, <em>Journal of Political Economy</em>, 94(1), 185–199. <a href="https://doi.org/10.1086/261368" target="_blank" rel="noopener">Read the abstract and publication details</a>.</li>
+</ol></section>
+</main>
+<footer><span>Daily Big Idea · Edition 032</span><span>Read carefully. Think differently.</span></footer>
+</div></body></html>
