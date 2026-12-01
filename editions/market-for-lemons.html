@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The Market for Lemons: how hidden information can push good products out of a market, and what investors can do about it.">
+<meta name="theme-color" content="#17232b">
+<title>The Market for Lemons — Daily Big Idea 033</title>
+<style>
+:root{--bg:#f2efe7;--sheet:#faf8f1;--ink:#17232b;--muted:#657078;--rule:#d5d0c5;--red:#c65c3a;--blue:#456b84;--gold:#bd9a55;--green:#dce8b0;--serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",sans-serif;--mono:Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.68 var(--sans)}
+a{color:var(--red);text-underline-offset:3px}a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{width:min(820px,calc(100% - 40px));margin:auto}
+.topbar{display:flex;justify-content:space-between;gap:15px;padding:21px 0;border-bottom:1px solid var(--rule);font:700 10px var(--mono);letter-spacing:.13em;text-transform:uppercase}.topbar a{color:var(--ink);text-decoration:none}.issue{color:var(--muted)}
+header{padding:clamp(54px,9vw,98px) 0 44px}.header-grid{display:grid;grid-template-columns:1fr 130px;gap:25px;align-items:end}.kicker,.label{font:700 10px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--red)}.kicker:before{content:"";display:inline-block;width:28px;height:2px;background:var(--red);vertical-align:middle;margin-right:10px}
+h1{margin:21px 0 18px;font:400 clamp(3.1rem,8.5vw,6.3rem)/.91 var(--serif);letter-spacing:-.065em}.dek{max-width:650px;margin:0;color:#465565;font:400 clamp(1.2rem,2.6vw,1.55rem)/1.48 var(--serif)}.header-stamp{width:118px;height:118px;border:1px solid var(--red);border-radius:50%;display:grid;place-items:center;transform:rotate(9deg);color:var(--red);font:700 10px/1.5 var(--mono);letter-spacing:.12em;text-align:center}
+.meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:28px;color:var(--muted);font:700 10px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.thesis{margin:10px 0 58px;padding:22px 24px;background:var(--ink);color:var(--sheet);border-left:6px solid var(--red);display:grid;grid-template-columns:1fr auto;gap:18px;align-items:end}.thesis strong{display:block;color:#f0bd70;font:700 10px var(--mono);letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}.thesis p{margin:0;font:400 1.2rem/1.4 var(--serif)}.thesis .stamp{color:#bfc9ce;font:700 9px var(--mono);letter-spacing:.12em;text-align:right}
+main{padding-bottom:68px}.label{margin:47px 0 10px;color:var(--blue)}h2{margin:0 0 17px;font:400 clamp(2rem,5vw,3rem)/1.06 var(--serif);letter-spacing:-.045em}h3{margin:24px 0 7px;font-size:1.04rem}p{margin:0 0 17px}.lead:first-letter{float:left;padding:8px 9px 0 0;color:var(--red);font:400 4.2rem/.76 var(--serif)}.pull{margin:34px 0;padding:9px 0 9px 24px;border-left:2px solid var(--gold);color:#31516a;font:italic 1.55rem/1.4 var(--serif)}
+.diagram{margin:34px 0 40px;padding:22px;background:var(--sheet);border:1px solid var(--rule)}.diagram-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px;color:var(--muted);font:700 9px var(--mono);letter-spacing:.12em;text-transform:uppercase}
+.quality-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.quality{padding:18px;background:#f4efe3;border:1px solid var(--rule);display:grid;grid-template-columns:82px 1fr;gap:14px;align-items:center}.quality-mark{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;text-align:center;font:700 10px/1.3 var(--mono);letter-spacing:.08em;border:1px solid #b6a17a;background:radial-gradient(circle at 35% 30%,#f4e9c9,#c6ad7a 70%,#a88c58);color:#4d412d;box-shadow:inset 0 0 0 4px rgba(255,255,255,.35)}.quality.lemon .quality-mark{border-color:#84969d;background:radial-gradient(circle at 35% 30%,#e3e6e2,#a9b3b1 72%,#79888d);color:#34414a}.quality-copy b{display:block;color:var(--red);font:700 10px var(--mono);letter-spacing:.11em;text-transform:uppercase;margin-bottom:5px}.quality-copy strong{display:block;font:400 1.18rem/1.2 var(--serif);margin-bottom:5px}.quality-copy span{display:block;color:#4f5b64;font-size:.8rem;line-height:1.5}
+.formula{margin:15px 0;padding:15px;background:#e5e9e7;border-top:3px solid var(--blue);font:700 clamp(.9rem,2.5vw,1.05rem)/1.6 var(--mono);overflow-wrap:anywhere}.outcome{margin-top:14px;padding:15px 17px;background:var(--ink);color:var(--sheet);display:grid;grid-template-columns:1fr 1fr;gap:14px}.outcome b{display:block;color:#f0bd70;font:700 9px var(--mono);letter-spacing:.12em;text-transform:uppercase;margin-bottom:4px}.outcome span{font:400 1rem/1.35 var(--serif)}.diagram-note{margin:15px 0 0;color:var(--muted);font-size:.78rem}
+.example{margin:26px 0;padding:23px 25px;background:#e5e9e7;border-top:3px solid var(--blue)}.tag{color:var(--blue);font:700 10px var(--mono);letter-spacing:.13em;text-transform:uppercase}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:23px}.mini{padding-top:12px;border-top:1px solid var(--rule)}.mini h3{margin-top:0;color:var(--blue)}
+.questions{counter-reset:q;list-style:none;padding:0;margin:20px 0 38px}.questions li{counter-increment:q;display:grid;grid-template-columns:40px 1fr;gap:14px;padding:15px 0;border-top:1px solid var(--rule)}.questions li:before{content:"0" counter(q);color:var(--red);font:700 12px var(--mono);padding-top:4px}
+.sources{margin-top:45px;padding:25px;background:var(--ink);color:var(--sheet)}.sources h2{font-size:2rem}.sources p{color:#cbd1d1;font-size:.9rem}.sources ol{padding-left:20px;margin:0}.sources li{padding:7px 0;font-size:.87rem}.sources a{color:#f0bd70}
+footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:22px 0 34px;border-top:1px solid var(--rule);color:var(--muted);font:700 9px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+@media(max-width:850px){.quality{grid-template-columns:1fr;text-align:center}.quality-mark{margin:auto}}@media(max-width:650px){body{font-size:15px}.wrap{width:calc(100% - 30px)}.header-grid{grid-template-columns:1fr}.header-stamp{width:88px;height:88px}.thesis{grid-template-columns:1fr}.thesis .stamp{text-align:left}.two-col,.quality-grid,.outcome{grid-template-columns:1fr}.quality{grid-template-columns:72px 1fr;text-align:left}.quality-mark{margin:0}.sources{padding:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body><div class="wrap">
+<nav class="topbar"><a href="../index.html">← Daily Big Idea / Archive</a><span class="issue">No. 033 / 01 Dec 2026</span></nav>
+<header><div class="header-grid"><div><div class="kicker">Information · Markets · Investing</div><h1>When the good cars<br>stop coming.</h1><p class="dek">If sellers know more about quality than buyers, buyers price the average. The best products can become underpriced, their owners walk away, and the market is left with a worse pool.</p></div><div class="header-stamp">FIELD<br>NOTES<br>NO. 033</div></div><div class="meta"><span>Edition 033</span><span>1 December 2026</span><span>Reading time · 7 minutes</span></div></header>
+<aside class="thesis"><div><strong>The idea in one sentence</strong><p>When buyers cannot distinguish high quality from low quality, they offer a price for the average. If that price is too low for the best sellers, those sellers leave, making the remaining market worse.</p></div><div class="stamp">HIDDEN<br>QUALITY.<br>VISIBLE PRICE.</div></aside>
+<main>
+<div class="label">01 / The opening scene</div><h2>Two cars. One careful buyer.</h2>
+<p class="lead">Imagine a used-car listing. The photos are flattering, the paint is clean, and the mileage looks reasonable. The seller knows something the buyer cannot easily see: the gearbox has started slipping when the engine is hot. Another seller has an equally polished car with a spotless service history and a reliable engine.</p>
+<p>The buyer cannot tell which car is which. A short test drive may not reveal the fault. A smooth description proves nothing. So the buyer does what a sensible buyer should do when quality is uncertain: offers a price based on the expected quality of the cars in the market, not the seller's confident description of this particular one.</p>
+<p>That price may be fair for an average car. It may be a poor price for the excellent one. The owner of the excellent car refuses to sell. The owner of the problematic car is delighted to accept. Over time, the cars most willing to appear at the market are disproportionately the ones buyers least want.</p>
+<div class="pull">The market does not need every seller to lie. It only needs good sellers to know when the average price is not good enough for them.</div>
+<p>This is <strong>adverse selection</strong>, the mechanism at the centre of George Akerlof's famous 1970 paper, <em>The Market for "Lemons": Quality Uncertainty and the Market Mechanism</em>. In American slang, a "lemon" is a defective car. The insight reaches far beyond cars: hidden quality can change who is willing to trade, which then changes the quality buyers should expect.</p>
+
+<div class="label">02 / The idea that changed economics</div><h2>A small used-car story with a very large consequence.</h2>
+<p>Akerlof's paper appeared in the <em>Quarterly Journal of Economics</em> in August 1970. It challenged a comfortable assumption in conventional models: that buyers and sellers can observe the relevant quality well enough for prices to coordinate trade.</p>
+<p>In many real markets, one side knows more. A car owner has lived with the vehicle. A borrower knows more about the business behind the loan. A person buying insurance knows more about their own health or habits than the insurer. The buyer may see the price and the product, but not the hidden type.</p>
+<p>Akerlof's contribution was to show that this information gap can change the market's composition. In 2001, Akerlof shared the Nobel Memorial Prize in Economic Sciences with Michael Spence and Joseph Stiglitz for their analyses of markets with asymmetric information. Their work helped explain why markets need institutions that make quality visible or make claims credible.</p>
+
+<div class="label">03 / The mechanism</div><h2>When the average price drives away the best.</h2>
+<p>Use a deliberately simple example. There are two kinds of used cars, and buyers cannot distinguish them before purchase. A good car is worth $15,000 to a buyer. A lemon is worth $5,000. Assume half the cars are good and half are lemons.</p>
+<div class="diagram"><div class="diagram-head"><span>The average-value trap</span><span>Illustrative numbers</span></div>
+<div class="quality-grid">
+<div class="quality"><div class="quality-mark">GOOD<br>CAR</div><div class="quality-copy"><b>High quality</b><strong>$15,000 buyer value</strong><span>The owner would rather keep the car than sell below $12,000.</span></div></div>
+<div class="quality lemon"><div class="quality-mark">LEMON</div><div class="quality-copy"><b>Low quality</b><strong>$5,000 buyer value</strong><span>The owner is willing to sell for $4,000 or more.</span></div></div>
+</div>
+<div class="formula">Expected value = (50% × $15,000) + (50% × $5,000) = $10,000</div>
+<div class="outcome"><div><b>Good seller</b><span>A $10,000 offer is too low. The owner withdraws the good car.</span></div><div><b>Lemon seller</b><span>A $10,000 offer is attractive. The lemon is much more likely to be sold.</span></div></div>
+<p class="diagram-note">The values and seller reservation prices are hypothetical. They illustrate the selection mechanism, not a measured used-car market.</p></div>
+<p>After the good cars leave, the buyer is no longer facing a market that is half good cars. The remaining pool is worse. Buyers revise their expected value downward and lower their offers. That makes selling a good car even less attractive, while sellers of poor-quality cars still have a reason to accept.</p>
+<p>The chain can reinforce itself:</p>
+<ol>
+<li><strong>Hidden quality:</strong> sellers know more about the product than buyers.</li>
+<li><strong>Average pricing:</strong> buyers protect themselves by offering a price that reflects the pool, not the seller's claim.</li>
+<li><strong>Good sellers withdraw:</strong> owners of high-quality products will not accept a price that treats their product like an average one.</li>
+<li><strong>Quality deteriorates:</strong> the remaining pool contains a greater share of low-quality products, justifying even more cautious offers.</li>
+</ol>
+<p>The market may shrink, become segmented, or in the starkest version of the model, fail to support trade in good products altogether. The failure is not that buyers cannot calculate. It is that they cannot verify which product they are being asked to buy.</p>
+
+<div class="label">04 / More than a car problem</div><h2>The same information gap appears in finance.</h2>
+<div class="example"><div class="tag">A real-world check · Used cars</div>
+<p>The mechanism is not just a classroom fable. In a 2014 study published in the <em>RAND Journal of Economics</em>, Jonathan Peterson and Henry Schneider examined used-car purchases and repair patterns using Consumer Expenditure Survey and Consumer Reports data. They found evidence of adverse selection around components including transmissions and engines, and concluded that hidden condition could meaningfully affect trade volume and the quality of cars traded.</p>
+<p>The detail matters: buyers may be able to inspect the bodywork, but still struggle to assess the parts that are expensive to repair. A market can be more transparent on some quality dimensions than others.</p></div>
+<div class="two-col">
+<div class="mini"><h3>Insurance</h3><p>People often know more about their own risk than an insurer does. If everyone is offered one pooled premium, some lower-risk customers may decide the price is not worth paying, while higher-risk customers remain. The pool can become costlier to insure, pushing premiums higher.</p></div>
+<div class="mini"><h3>Capital markets</h3><p>Suppose outside investors cannot distinguish strong smaller companies from weak ones because reporting is thin and operating performance is hard to verify. They may apply a discount to the whole group. A strong company may postpone an equity issue rather than sell shares at a price that fails to recognise its quality.</p></div>
+</div>
+<p>Michael Rothschild and Joseph Stiglitz formalised the insurance version in their 1976 paper on competitive insurance markets under adverse selection. In finance, the same logic helps explain why disclosure, independent verification and credible track records matter: without them, good borrowers or issuers can be priced alongside weaker ones.</p>
+
+<div class="label">05 / How markets fight back</div><h2>Make quality visible. Or make the promise costly to fake.</h2>
+<p>Markets have developed ways to limit the damage. The solutions generally fall into three families.</p>
+<h3>1. Signalling: the informed party proves something.</h3>
+<p>A seller can offer a credible signal of quality. A warranty backed by a solvent dealer is more informative than the sentence "runs perfectly". A documented service history, an independent inspection, or a long record of repeat customers can also make the quality claim more believable. The signal works best when it is harder for a poor-quality seller to imitate than for a good-quality seller to provide.</p>
+<h3>2. Screening: the less-informed party investigates.</h3>
+<p>A buyer can pay for an independent mechanic, inspect repair records, test a product, or design a contract that encourages different types to reveal themselves. Insurers use underwriting and contract design; lenders examine cash flows, collateral and covenants; investors use channel checks, site visits and forensic analysis of financial statements.</p>
+<h3>3. Reputation and rules: trust becomes an asset.</h3>
+<p>Brand names, repeat transactions, consumer-protection rules, standardised disclosure and independent audits can reduce the information gap. A seller with a long-term reputation has something valuable to lose by passing off a poor product as a good one. But the institution must be credible: a certificate no one checks is only another glossy label.</p>
+<p>These mechanisms do not make information perfect. They make it less expensive to distinguish quality and raise the cost of pretending.</p>
+
+<div class="label">06 / The important distinction</div><h2>Adverse selection is not the same as moral hazard.</h2>
+<p>Both arise from imperfect information, but timing separates them.</p>
+<div class="two-col">
+<div class="mini"><h3>Adverse selection</h3><p><strong>Before the deal.</strong> One side has private information about its type or existing quality. The buyer cannot tell which risk or product it is taking on. The mix of participants changes because of that hidden information.</p></div>
+<div class="mini"><h3>Moral hazard</h3><p><strong>After the deal.</strong> One side can take actions the other cannot fully observe. For example, an insured party may take less care because someone else bears part of the loss. The problem is hidden behaviour after the contract.</p></div>
+</div>
+<p>The distinction matters for investors. A company that is already riskier than it appears is an adverse-selection problem. A company that changes its behaviour after receiving cheap funding or a guarantee can create a moral-hazard problem. One requires better information about what you are buying; the other requires incentives and monitoring that still work after the transaction.</p>
+
+<div class="label">07 / What can go wrong with the cure?</div><h2>Signals are useful. They are not magic.</h2>
+<ul>
+<li><strong>Signals can be copied.</strong> A polished presentation, expensive headquarters or confident management team may be easy to imitate. A signal is useful only when it is difficult to fake or backed by consequences.</li>
+<li><strong>Screening is costly.</strong> A full technical review, audit or site inspection takes time and money. The cost may be uneconomic for small transactions.</li>
+<li><strong>Reputation can fail.</strong> A well-known brand can still sell a bad product. A warranty is only as good as the party that must honour it.</li>
+<li><strong>Information can be incomplete rather than private.</strong> Sometimes neither buyer nor seller knows what a product will do in the future. That is uncertainty, not necessarily adverse selection.</li>
+<li><strong>Markets can work around the problem.</strong> Warranties, quality tiers, leases, trusted intermediaries and repeated customer relationships can sustain trade. Akerlof's model identifies a risk, not an automatic prediction that every opaque market collapses.</li>
+</ul>
+
+<div class="label">08 / Put it to work</div><h2>Five questions for an investor.</h2>
+<ol class="questions">
+<li>What important fact does management, the borrower or the seller know that outside investors cannot independently verify?</li>
+<li>Which quality signals are costly to fake: audited numbers, repeat customers, warranty performance, renewal rates, technical tests or a long record through a downturn?</li>
+<li>Who is choosing to transact at today's price, and who is quietly refusing to sell or raise capital at it?</li>
+<li>Does a low valuation reflect temporary pessimism, or does it compensate for a genuine inability to distinguish strong businesses from weak ones?</li>
+<li>What new evidence would change the market's estimate of quality, and can that evidence be obtained before the investment decision?</li>
+</ol>
+<p><strong>The practical takeaway:</strong> A low price can be an opportunity, but it can also be the market's rational response to not knowing what is inside the box. Before calling something mispriced, ask whether you have discovered quality that others have missed, or whether you are simply unable to see the same risk they are pricing.</p>
+
+<section class="sources"><h2>Further reading</h2><p>Original theory, later work on insurance, and evidence from the market that inspired the model.</p><ol>
+<li>George A. Akerlof (August 1970), "The Market for 'Lemons': Quality Uncertainty and the Market Mechanism," <em>The Quarterly Journal of Economics</em>, 84(3), 488–500. <a href="https://academic.oup.com/qje/article/84/3/488/1896241" target="_blank" rel="noopener">Read the original paper details</a>.</li>
+<li>Michael Rothschild and Joseph E. Stiglitz (November 1976), "Equilibrium in Competitive Insurance Markets: An Essay on the Economics of Imperfect Information," <em>The Quarterly Journal of Economics</em>, 90(4), 629–649. <a href="https://academic.oup.com/qje/article-abstract/90/4/629/1886620" target="_blank" rel="noopener">Read the paper details</a>.</li>
+<li>Jonathan R. Peterson and Henry S. Schneider (25 March 2014), "Adverse selection in the used-car market: evidence from purchase and repair patterns in the Consumer Expenditure Survey," <em>The RAND Journal of Economics</em>, 45(1), 140–154. <a href="https://doi.org/10.1111/1756-2171.12045" target="_blank" rel="noopener">Read the study</a>.</li>
+<li>National Bureau of Economic Research (2001), "Joseph E. Stiglitz, George Akerlof, and Michael Spence Won 2001 Nobel Prize for Their Analyses of Markets with Asymmetric Information." <a href="https://www.nber.org/news/joseph-e-stiglitz-george-akerlof-and-michael-spence-won-2001-nobel-prize-their-analyses-markets" target="_blank" rel="noopener">Read the research summary</a>.</li>
+</ol></section>
+</main>
+<footer><span>Daily Big Idea · Edition 033</span><span>Read carefully. Think differently.</span></footer>
+</div></body></html>
